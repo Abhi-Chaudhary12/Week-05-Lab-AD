@@ -1,0 +1,15 @@
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/bin/Debug/net9.0/Week-04 Lab
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/bin/Debug/net9.0/Week-04 Lab.deps.json
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/bin/Debug/net9.0/Week-04 Lab.runtimeconfig.json
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/bin/Debug/net9.0/Week-04 Lab.dll
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/bin/Debug/net9.0/Week-04 Lab.pdb
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.AssemblyInfoInputs.cache
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.AssemblyInfo.cs
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.csproj.CoreCompileInputs.cache
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.sourcelink.json
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.dll
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/refint/Week-04 Lab.dll
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.pdb
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/Week-04 Lab.genruntimeconfig.cache
+/Users/abishekkiller123gmail.com/RiderProjects/Lab-04/Week-04 Lab/obj/Debug/net9.0/ref/Week-04 Lab.dll
